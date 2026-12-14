@@ -1,0 +1,7 @@
+ResearchKit Free Demo v1.0 — public demo reuse terms
+
+Anyone may use and modify the original free-demo notebook and documentation for learning and research, and share the demo unchanged with attribution to ResearchKit. Resale and redistribution of modified demo materials are not permitted.
+
+The Iris dataset remains under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); these terms do not restrict rights granted by that dataset's own license. Third-party software dependencies retain their respective licenses.
+
+Teaching materials are provided as-is, without guarantees of suitability for a particular study or journal acceptance.
